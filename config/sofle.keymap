@@ -84,17 +84,18 @@
 
         raise_layer {
             display-name = "RAISE";
-// Mac shortcuts (Cmd / Option). Encoders: left = word jump, right = line up/down.
+// Mac shortcuts (Cmd / Option). Ctrl+T and Ctrl+S stay Ctrl: they drive Zellij in the
+// terminal on every OS. Encoders: left = word jump, right = line up/down.
 // ------------------------------------------------------------------------------------------------------------
 // |       |     |     |      |      |      |                   |      |       |       |      |       |       |
-// |       |SHOT▢|SHOT |      |      | CMD T|                   | PGUP | OPT ← |   ↑   | OPT →|OPT BKSP| BKSPC|
-// |       | ALT |CMD S|SHIFT |      | CAPSW|                   | PGDN |   ←   |   ↓   |  →   |  DEL  | BKSPC |
+// |       |SHOT▢|SHOT |      |      |CTL(T)|                   | PGUP | OPT ← |   ↑   | OPT →|OPT BKSP| BKSPC|
+// |       | ALT |CTL(S)|SHIFT|      | CAPSW|                   | PGDN |   ←   |   ↓   |  →   |  DEL  | BKSPC |
 // |       |CMD Z|CMD X|CMD C |CMD V |      |        |  |       |      | LINE← |       |LINE→ |       |       |
 //               |     |      |      |      |        |  |       |      |       |       |      |
             bindings = <
 &trans &trans           &trans           &trans       &trans       &trans                        &trans    &trans       &trans       &trans        &trans         &trans
-&trans &kp LG(LS(N4))   &kp LG(LS(N5))   &trans       &trans       &kp LG(T)                     &kp PG_UP &kp LA(LEFT) &kp UP       &kp LA(RIGHT) &kp LA(BSPC)   &kp BSPC
-&trans &kp LALT         &kp LG(S)        &kp LSHFT    &trans       &caps_word                    &kp PG_DN &kp LEFT     &kp DOWN     &kp RIGHT     &kp DEL        &kp BSPC
+&trans &kp LG(LS(N4))   &kp LG(LS(N5))   &trans       &trans       &kp LC(T)                     &kp PG_UP &kp LA(LEFT) &kp UP       &kp LA(RIGHT) &kp LA(BSPC)   &kp BSPC
+&trans &kp LALT         &kp LC(S)        &kp LSHFT    &trans       &caps_word                    &kp PG_DN &kp LEFT     &kp DOWN     &kp RIGHT     &kp DEL        &kp BSPC
 &trans &kp LG(Z)        &kp LG(X)        &kp LG(C)    &kp LG(V)    &trans       &trans   &trans  &trans    &kp LG(LEFT) &trans       &kp LG(RIGHT) &trans         &trans
                         &trans           &trans       &trans       &trans       &trans   &trans  &trans    &trans       &trans       &trans
             >;

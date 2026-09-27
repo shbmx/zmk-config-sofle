@@ -28,7 +28,8 @@ Standard QWERTY layout with ESC, TAB, and modifier keys in expected positions.
 
 ### RAISE (Mac)
 - Navigation keys (arrows, page up/down, line start/end with Cmd+Left/Right)
-- Cmd shortcuts: undo, cut, copy, paste, save, new tab
+- Cmd shortcuts: undo, cut, copy, paste
+- Ctrl+T and Ctrl+S stay Ctrl on every OS (Zellij tabs and panes)
 - Word navigation and delete-word with Option
 - Screenshots: Cmd+Shift+4 (area) and Cmd+Shift+5 (tool)
 - Caps word: capitalises the next word, then turns itself off
